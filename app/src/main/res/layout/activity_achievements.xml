@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/drawerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:background="#2d2d2d">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="#2d2d2d">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:orientation="horizontal"
+                android:background="#2D2D2D"
+                android:gravity="center_vertical"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp">
+
+                <Button
+                    android:id="@+id/btnHamburger"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:text="☰"
+                    android:textSize="20sp"
+                    android:textColor="#FF751F"
+                    android:background="@android:color/transparent"
+                    android:padding="0dp" />
+
+                <TextView
+                    android:id="@+id/tvPageTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="StepsUp"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#FF751F"
+                    android:layout_marginStart="8dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Achievements"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="#ff751f"
+                    android:layout_marginBottom="20dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/green_box"
+                    android:padding="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:elevation="2dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="First Steps"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#efefef" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Walk 1,000 total steps"
+                        android:textSize="13sp"
+                        android:textColor="#afafaf"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvAch1Status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Unlocked"
+                        android:textSize="13sp"
+                        android:textColor="#4caf50"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/green_box"
+                    android:padding="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:elevation="2dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3-Day Streak"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#efefef" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hit your daily goal 3 days in a row"
+                        android:textSize="13sp"
+                        android:textColor="#afafaf"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvAch2Status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Unlocked"
+                        android:textSize="13sp"
+                        android:textColor="#4caf50"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/orange_box"
+                    android:padding="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:elevation="2dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="7-Day Streak"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#efefef" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hit your daily goal 7 days in a row"
+                        android:textSize="13sp"
+                        android:textColor="#afafaf"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvAch3Status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Locked"
+                        android:textSize="13sp"
+                        android:textColor="#ee4b2b"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/legendary_box"
+                    android:padding="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:elevation="2dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="30-Day Champion"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#efefef" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hit your daily goal 30 days in a row"
+                        android:textSize="13sp"
+                        android:textColor="#afafaf"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvAch4Status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Locked"
+                        android:textSize="13sp"
+                        android:textColor="#ee4b2b"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/mythic_box"
+                    android:padding="16dp"
+                    android:elevation="2dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3 Month Monster"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#efefef" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Keep your streak for 3 months"
+                        android:textSize="13sp"
+                        android:textColor="#afafaf"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvAch5Status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Locked"
+                        android:textSize="13sp"
+                        android:textColor="#ee4b2b"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="240dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="start"
+            android:orientation="vertical"
+            android:background="#2D2D2D"
+            android:padding="16dp">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="StepsUp"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#FF751F"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="16dp" />
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Keep walking!"
+                android:textSize="13sp"
+                android:textColor="#888888"
+                android:layout_marginBottom="32dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#FF751F"
+                android:alpha="0.4" />
+
+            <TextView
+                android:id="@+id/btnNavDashboard"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Dashboard"
+                android:textColor="#ff751f"
+                android:textSize="15sp"
+                android:gravity="start|center_vertical"
+                android:paddingStart="8dp"
+                android:background="#2d2d2d"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/btnNavAchievements"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Achievements"
+                android:textColor="#ffffff"
+                android:textSize="15sp"
+                android:gravity="start|center_vertical"
+                android:paddingStart="8dp"
+                android:background="@drawable/highlight_orange"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/btnNavProfile"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Profile"
+                android:textColor="#ff751f"
+                android:textSize="15sp"
+                android:gravity="start|center_vertical"
+                android:paddingStart="8dp"
+                android:background="#2d2d2d"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="8dp" />
+
+        </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>

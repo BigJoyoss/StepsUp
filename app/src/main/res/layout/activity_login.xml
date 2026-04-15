@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#2d2d2d">
+
+    <!-- App Title -->
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="StepsUp"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"
+        android:layout_marginBottom="10dp"
+        android:src="@drawable/stepsupfinaltransparentlogo"/>
+
+    <!-- Tagline -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Track your steps. Build your streak."
+        android:textSize="14sp"
+        android:textColor="#4caf50"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Username Label -->
+    <TextView
+        android:id="@+id/lbluser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Username"
+        android:textSize="14sp"
+        android:textColor="#ffffff"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Username Input -->
+    <EditText
+        android:id="@+id/etUsername"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="Enter your username"
+        android:inputType="text"
+        android:textSize="14sp"
+        android:textColor="#ffffff"
+        android:textColorHint="#ffffff"
+        android:background="@drawable/orange_box"
+        android:padding="10dp" />
+
+    <!-- Password Label -->
+    <TextView
+        android:id="@+id/lblpass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Password"
+        android:textSize="14sp"
+        android:textColor="#ffffff"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Password Input -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="Enter your password"
+        android:inputType="textPassword"
+        android:textSize="14sp"
+        android:textColor="#ffffff"
+        android:textColorHint="#ffffff"
+        android:background="@drawable/orange_box"
+        android:padding="10dp"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Go to Register -->
+    <Button
+        android:id="@+id/btnGoToRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No account? Register here"
+        android:background="@android:color/transparent"
+        android:textColor="#4CAF50"
+        android:textSize="14sp" />
+
+</LinearLayout>
