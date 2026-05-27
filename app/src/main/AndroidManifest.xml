@@ -3,6 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <application
+        android:name=".app.CustomApp"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -12,13 +13,13 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.StepsUp"
         tools:targetApi="31">
-        <activity android:name=".LoginActivity" />
-        <activity android:name=".DashboardActivity" />
-        <activity android:name=".AchievementsActivity" />
-        <activity android:name=".ProfileActivity" />
-        <activity android:name=".RegistrationActivity" />
+        <activity android:name=".screens.login.LoginActivity" />
+        <activity android:name=".screens.dashboard.DashboardActivity" />
+        <activity android:name=".screens.achievements.AchievementsActivity" />
+        <activity android:name=".screens.profile.ProfileActivity" />
+        <activity android:name=".screens.registration.RegistrationActivity" />
         <activity
-            android:name=".MainActivity"
+            android:name=".screens.main.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
